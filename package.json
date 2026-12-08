@@ -1,0 +1,9 @@
+{
+  "name": "shadw-music",
+  "version": "1.0.0",
+  "description": "A tiny JSON music format, a deterministic synth and a Web Audio player for games. No dependencies.",
+  "license": "MIT",
+  "main": "src/shadw-music.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node tests/run.js" }
+}

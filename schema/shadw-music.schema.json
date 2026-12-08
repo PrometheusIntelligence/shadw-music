@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "shadw-music/1",
+  "type": "object",
+  "required": ["format", "title", "bpm", "instruments", "tracks", "song"],
+  "properties": {
+    "format": { "const": "shadw-music/1" },
+    "title": { "type": "string", "minLength": 1 },
+    "bpm": { "type": "number", "minimum": 30, "maximum": 300 },
+    "stepsPerBar": { "type": "integer", "minimum": 2, "maximum": 64, "default": 16 },
+    "swing": { "type": "number", "minimum": 0, "maximum": 0.5 },
+    "level": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+    "instruments": { "type": "object", "minProperties": 1, "additionalProperties": { "$ref": "#/$defs/instrument" } },
+    "tracks": { "type": "array", "minItems": 1, "items": { "type": "object", "required": ["id", "instrument"], "properties": { "id": { "type": "string" }, "instrument": { "type": "string" }, "layer": { "type": "integer", "minimum": 0, "maximum": 7 }, "gain": { "type": "number", "minimum": 0, "maximum": 2 } } } },
+    "patterns": { "type": "object", "additionalProperties": { "$ref": "#/$defs/block" } },
+    "song": { "type": "array", "items": { "type": "string" } },
+    "stings": { "type": "object", "additionalProperties": { "$ref": "#/$defs/block" } },
+    "echo": { "type": "object", "required": ["beats", "feedback", "mix"], "properties": { "beats": { "type": "number", "exclusiveMinimum": 0, "maximum": 4 }, "feedback": { "type": "number", "minimum": 0, "exclusiveMaximum": 0.95 }, "mix": { "type": "number", "minimum": 0, "maximum": 1 } } }
+  },
+  "$defs": {
+    "instrument": { "type": "object", "properties": {
+      "wave": { "enum": ["sine", "triangle", "square", "saw", "noise"] },
+      "drum": { "enum": ["kick", "snare", "hat", "openhat", "clap"] },
+      "gain": { "type": "number", "minimum": 0, "maximum": 2 },
+      "adsr": { "type": "array", "items": { "type": "number", "minimum": 0, "maximum": 10 }, "minItems": 4, "maxItems": 4 },
+      "lp": { "type": "number", "minimum": 50, "maximum": 20000 },
+      "voices": { "type": "integer", "minimum": 1, "maximum": 4 },
+      "detune": { "type": "number" },
+      "vibrato": { "type": "number" } } },
+    "block": { "type": "object", "required": ["bars", "tracks"], "properties": { "bars": { "type": "integer", "minimum": 1, "maximum": 64 }, "bpm": { "type": "number" }, "level": { "type": "number" }, "tracks": { "type": "object", "additionalProperties": { "type": "string" } } } }
+  }
+}

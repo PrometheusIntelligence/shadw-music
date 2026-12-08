@@ -1,0 +1,146 @@
+{
+ "format": "shadw-music/1",
+ "title": "Concrete Hours",
+ "bpm": 88,
+ "stepsPerBar": 16,
+ "swing": 0.08,
+ "key": "A minor",
+ "license": "MIT",
+ "description": "Calm night-city bed. Layers: 0 pad and bass, 1 arpeggio, 2 drums, 3 lead.",
+ "instruments": {
+  "pad": {
+   "wave": "saw",
+   "gain": 0.22,
+   "adsr": [
+    0.35,
+    0.3,
+    0.7,
+    0.7
+   ],
+   "lp": 900,
+   "voices": 2,
+   "detune": 9
+  },
+  "bass": {
+   "wave": "triangle",
+   "gain": 0.7,
+   "adsr": [
+    0.01,
+    0.12,
+    0.6,
+    0.14
+   ],
+   "lp": 700
+  },
+  "keys": {
+   "wave": "square",
+   "gain": 0.16,
+   "adsr": [
+    0.004,
+    0.22,
+    0,
+    0.18
+   ],
+   "lp": 2400
+  },
+  "lead": {
+   "wave": "saw",
+   "gain": 0.17,
+   "adsr": [
+    0.03,
+    0.1,
+    0.7,
+    0.25
+   ],
+   "lp": 1900,
+   "vibrato": 0.35
+  },
+  "kick": {
+   "drum": "kick",
+   "gain": 0.9
+  },
+  "snare": {
+   "drum": "snare",
+   "gain": 0.55
+  },
+  "hat": {
+   "drum": "hat",
+   "gain": 0.35
+  }
+ },
+ "tracks": [
+  {
+   "id": "pad",
+   "instrument": "pad",
+   "layer": 0
+  },
+  {
+   "id": "bass",
+   "instrument": "bass",
+   "layer": 0
+  },
+  {
+   "id": "keys",
+   "instrument": "keys",
+   "layer": 1
+  },
+  {
+   "id": "kick",
+   "instrument": "kick",
+   "layer": 2
+  },
+  {
+   "id": "snare",
+   "instrument": "snare",
+   "layer": 2
+  },
+  {
+   "id": "hat",
+   "instrument": "hat",
+   "layer": 2
+  },
+  {
+   "id": "lead",
+   "instrument": "lead",
+   "layer": 3
+  }
+ ],
+ "patterns": {
+  "a": {
+   "bars": 4,
+   "tracks": {
+    "pad": "A3+C4+E4:16 | F3+A3+C4:16 | C4+E4+G4:16 | G3+B3+D4:16",
+    "bass": "A2:3 -:1 A2:3 -:1 E3:2 -:2 A2:2 -:2 | F2:3 -:1 F2:3 -:1 C3:2 -:2 F2:2 -:2 | C3:3 -:1 C3:3 -:1 G2:2 -:2 C3:2 -:2 | G2:3 -:1 G2:3 -:1 D3:2 -:2 G2:2 -:2",
+    "keys": "A4:2 C5:2 E5:2 C5:2 A4:2 C5:2 E5:2 C5:2 | A4:2 C5:2 F5:2 C5:2 A4:2 C5:2 F5:2 C5:2 | G4:2 C5:2 E5:2 C5:2 G4:2 C5:2 E5:2 C5:2 | G4:2 B4:2 D5:2 B4:2 G4:2 B4:2 D5:2 B4:2",
+    "kick": "x:1 -:5 x:1 -:1 x:1 -:7 | x:1 -:5 x:1 -:1 x:1 -:7 | x:1 -:5 x:1 -:1 x:1 -:7 | x:1 -:5 x:1 -:1 x:1 -:7",
+    "snare": "-:4 x -:3 -:4 x -:3 | -:4 x -:3 -:4 x -:3 | -:4 x -:3 -:4 x -:3 | -:4 x -:3 -:4 x -:3",
+    "hat": "x - x - x - x - x - x - x - x - | x - x - x - x - x - x - x - x - | x - x - x - x - x - x - x - x - | x - x - x - x - x - x - x - x -",
+    "lead": "E5:4 D5:2 C5:2 E5:4 -:4 | C5:4 A4:2 C5:2 F5:4 -:4 | E5:4 G5:2 E5:2 D5:4 -:4 | D5:4 B4:2 D5:2 G4:4 -:4"
+   }
+  },
+  "b": {
+   "bars": 4,
+   "tracks": {
+    "pad": "D4+F4+A4:16 | A3+C4+E4:16 | F3+A3+C4:16 | E3+G#3+B3:16",
+    "bass": "D3:3 -:1 D3:3 -:1 A2:2 -:2 D3:2 -:2 | A2:3 -:1 A2:3 -:1 E3:2 -:2 A2:2 -:2 | F2:3 -:1 F2:3 -:1 C3:2 -:2 F2:2 -:2 | E2:3 -:1 E2:3 -:1 B2:2 -:2 E2:2 -:2",
+    "keys": "A4:2 D5:2 F5:2 D5:2 A4:2 D5:2 F5:2 D5:2 | A4:2 C5:2 E5:2 C5:2 A4:2 C5:2 E5:2 C5:2 | A4:2 C5:2 F5:2 C5:2 A4:2 C5:2 F5:2 C5:2 | G#4:2 B4:2 E5:2 B4:2 G#4:2 B4:2 E5:2 B4:2",
+    "kick": "x:1 -:5 x:1 -:1 x:1 -:7 | x:1 -:5 x:1 -:1 x:1 -:7 | x:1 -:5 x:1 -:1 x:1 -:7 | x:1 -:5 x:1 -:1 x:1 -:7",
+    "snare": "-:4 x -:3 -:4 x -:3 | -:4 x -:3 -:4 x -:3 | -:4 x -:3 -:4 x -:3 | -:4 x -:3 -:4 x -:3",
+    "hat": "x - x - x - x - x - x - x - x - | x - x - x - x - x - x - x - x - | x - x - x - x - x - x - x - x - | x - x - x - x - x - x - x - x -",
+    "lead": "F5:4 E5:2 D5:2 A4:4 -:4 | C5:4 E5:2 A5:2 E5:4 -:4 | A5:4 G5:2 F5:2 C5:4 -:4 | B4:4 G#4:2 B4:2 E5:4 -:4"
+   }
+  }
+ },
+ "song": [
+  "a",
+  "a",
+  "b",
+  "a"
+ ],
+ "echo": {
+  "beats": 0.75,
+  "feedback": 0.32,
+  "mix": 0.22
+ },
+ "level": 0.85
+}

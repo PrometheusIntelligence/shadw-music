@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>shadw-music demo</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;background:#16181b;color:#e9e5db;margin:0;padding:20px;max-width:640px}h1{font-size:20px}button{font:inherit;min-height:44px;padding:0 16px;margin:4px 4px 4px 0;background:#23262a;color:#e9e5db;border:2px solid #6a6e75;cursor:pointer}button.on{background:#e8b923;color:#111}label{display:block;margin:12px 0 4px}input[type=range]{width:100%;min-height:32px}small{color:#9a978e}</style></head>
+<body><h1>shadw-music demo</h1><p><small>Audio starts when you press a button.</small></p>
+<div id="songs"></div><label>Intensity <b id="lv">0</b> (layers faded in)</label><input id="int" type="range" min="0" max="3" step="0.1" value="0"><label>Volume</label><input id="vol" type="range" min="0" max="1" step="0.05" value="0.6"><p><button id="stop">Stop</button></p>
+<h2 style="font-size:16px">Stings</h2><div id="st"></div><p id="msg"></p>
+<script src="../src/shadw-music.js"></script><script>
+var cur=null,sfx=null;function $(i){return document.getElementById(i)}
+["concrete-hours","final-rounds"].forEach(function(n){var b=document.createElement("button");b.textContent=n;b.onclick=function(){fetch("../songs/"+n+".json").then(function(r){return r.json()}).then(function(s){if(cur)cur.stop(.2);var t0=performance.now();cur=ShadwMusic.createPlayer(s,{volume:+$("vol").value});cur.play();cur.setIntensity(+$("int").value);$("msg").textContent="rendered in "+Math.round(performance.now()-t0)+" ms"})};$("songs").appendChild(b)});
+$("int").oninput=function(){$("lv").textContent=this.value;if(cur)cur.setIntensity(+this.value)};$("vol").oninput=function(){if(cur)cur.setVolume(+this.value);if(sfx)sfx.setVolume(+this.value)};$("stop").onclick=function(){if(cur)cur.stop()};
+fetch("../songs/game-sfx.json").then(function(r){return r.json()}).then(function(s){sfx=ShadwMusic.createPlayer(s,{volume:.6});Object.keys(s.stings).forEach(function(k){var b=document.createElement("button");b.textContent=k;b.onclick=function(){sfx.sting(k)};$("st").appendChild(b)})});
+</script></body></html>

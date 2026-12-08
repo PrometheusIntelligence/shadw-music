@@ -1,0 +1,139 @@
+{
+ "format": "shadw-music/1",
+ "title": "Shadw Game Sounds",
+ "bpm": 120,
+ "stepsPerBar": 16,
+ "license": "MIT",
+ "description": "Short stings and interface sounds. No loop.",
+ "instruments": {
+  "blip": {
+   "wave": "square",
+   "gain": 0.5,
+   "adsr": [
+    0.002,
+    0.05,
+    0.2,
+    0.06
+   ],
+   "lp": 3500
+  },
+  "chime": {
+   "wave": "triangle",
+   "gain": 0.8,
+   "adsr": [
+    0.005,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "lp": 5000
+  },
+  "low": {
+   "wave": "saw",
+   "gain": 0.7,
+   "adsr": [
+    0.01,
+    0.2,
+    0.6,
+    0.4
+   ],
+   "lp": 900
+  },
+  "snare": {
+   "drum": "snare",
+   "gain": 0.8
+  }
+ },
+ "tracks": [
+  {
+   "id": "blip",
+   "instrument": "blip",
+   "layer": 0
+  },
+  {
+   "id": "chime",
+   "instrument": "chime",
+   "layer": 0
+  },
+  {
+   "id": "low",
+   "instrument": "low",
+   "layer": 0
+  },
+  {
+   "id": "hit",
+   "instrument": "snare",
+   "layer": 0
+  }
+ ],
+ "patterns": {},
+ "song": [],
+ "stings": {
+  "select": {
+   "bars": 1,
+   "bpm": 150,
+   "tracks": {
+    "blip": "E5 -:15"
+   }
+  },
+  "build": {
+   "bars": 1,
+   "bpm": 140,
+   "tracks": {
+    "blip": "C4 E4 G4 C5:3 -:10"
+   }
+  },
+  "coin": {
+   "bars": 1,
+   "bpm": 140,
+   "tracks": {
+    "chime": "E5 A5:4 -:11"
+   }
+  },
+  "bell": {
+   "bars": 1,
+   "bpm": 80,
+   "tracks": {
+    "chime": "A4+E5:12 -:4"
+   }
+  },
+  "takeover": {
+   "bars": 2,
+   "bpm": 100,
+   "tracks": {
+    "low": "A3:3 F3:3 E3:3 A2:12 -:11",
+    "hit": "x -:31"
+   }
+  },
+  "win": {
+   "bars": 2,
+   "bpm": 120,
+   "tracks": {
+    "chime": "C5:2 E5:2 G5:2 C6:10 -:16"
+   }
+  },
+  "lose": {
+   "bars": 2,
+   "bpm": 110,
+   "tracks": {
+    "low": "E4:4 D4:4 C4:4 A3:16 -:4"
+   }
+  },
+  "error": {
+   "bars": 1,
+   "bpm": 140,
+   "tracks": {
+    "low": "E3:2 D#3:5 -:9"
+   }
+  },
+  "gazette": {
+   "bars": 2,
+   "bpm": 100,
+   "tracks": {
+    "chime": "A4:2 C5:2 E5:2 A5:2 E5:2 C5:2 A4:8 -:12",
+    "low": "A2:8 -:24"
+   }
+  }
+ },
+ "level": 0.8
+}

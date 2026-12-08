@@ -1,0 +1,133 @@
+{
+ "format": "shadw-music/1",
+ "title": "Final Rounds",
+ "bpm": 122,
+ "stepsPerBar": 16,
+ "key": "D minor",
+ "license": "MIT",
+ "description": "Tense drive for the closing rounds. Layers: 0 pad and bass, 1 arpeggio, 2 drums, 3 lead.",
+ "instruments": {
+  "pad": {
+   "wave": "saw",
+   "gain": 0.2,
+   "adsr": [
+    0.35,
+    0.3,
+    0.7,
+    0.7
+   ],
+   "lp": 900,
+   "voices": 2,
+   "detune": 9
+  },
+  "bass": {
+   "wave": "saw",
+   "gain": 0.55,
+   "adsr": [
+    0.005,
+    0.08,
+    0.5,
+    0.08
+   ],
+   "lp": 520
+  },
+  "keys": {
+   "wave": "square",
+   "gain": 0.16,
+   "adsr": [
+    0.004,
+    0.22,
+    0,
+    0.18
+   ],
+   "lp": 2400
+  },
+  "lead": {
+   "wave": "saw",
+   "gain": 0.17,
+   "adsr": [
+    0.03,
+    0.1,
+    0.7,
+    0.25
+   ],
+   "lp": 1900,
+   "vibrato": 0.35
+  },
+  "kick": {
+   "drum": "kick",
+   "gain": 0.9
+  },
+  "snare": {
+   "drum": "snare",
+   "gain": 0.55
+  },
+  "hat": {
+   "drum": "hat",
+   "gain": 0.35
+  }
+ },
+ "tracks": [
+  {
+   "id": "pad",
+   "instrument": "pad",
+   "layer": 0
+  },
+  {
+   "id": "bass",
+   "instrument": "bass",
+   "layer": 0
+  },
+  {
+   "id": "keys",
+   "instrument": "keys",
+   "layer": 1
+  },
+  {
+   "id": "kick",
+   "instrument": "kick",
+   "layer": 2
+  },
+  {
+   "id": "snare",
+   "instrument": "snare",
+   "layer": 2
+  },
+  {
+   "id": "hat",
+   "instrument": "hat",
+   "layer": 2
+  },
+  {
+   "id": "lead",
+   "instrument": "lead",
+   "layer": 3
+  }
+ ],
+ "patterns": {
+  "a": {
+   "bars": 4,
+   "tracks": {
+    "pad": "D3+F3+A3:16 | Bb2+D3+F3:16 | G2+Bb2+D3:16 | A2+C#3+E3:16",
+    "bass": "D2:2 D2:2 D2:2 D2:2 A2:2 D2:2 A2:2 D2:2 | Bb1:2 Bb1:2 Bb1:2 Bb1:2 F2:2 Bb1:2 F2:2 Bb1:2 | G1:2 G1:2 G1:2 G1:2 D2:2 G1:2 D2:2 G1:2 | A1:2 A1:2 A1:2 A1:2 E2:2 A1:2 E2:2 A1:2",
+    "keys": "D5:2 F5:2 A5:2 F5:2 D5:2 F5:2 A5:2 F5:2 | D5:2 F5:2 Bb5:2 F5:2 D5:2 F5:2 Bb5:2 F5:2 | D5:2 G5:2 Bb5:2 G5:2 D5:2 G5:2 Bb5:2 G5:2 | E5:2 A5:2 C#6:2 A5:2 E5:2 A5:2 C#6:2 A5:2",
+    "kick": "x:2 -:2 x:2 -:2 x:2 -:2 x:2 -:2 | x:2 -:2 x:2 -:2 x:2 -:2 x:2 -:2 | x:2 -:2 x:2 -:2 x:2 -:2 x:2 -:2 | x:2 -:2 x:2 -:2 x:2 -:2 x:2 -:2",
+    "snare": "-:4 x -:3 -:4 x -:3 | -:4 x -:3 -:4 x -:3 | -:4 x -:3 -:4 x -:3 | -:4 x -:3 -:4 x -:3",
+    "hat": "x x x x x x x x x x x x x x x x | x x x x x x x x x x x x x x x x | x x x x x x x x x x x x x x x x | x x x x x x x x x x x x x x x x",
+    "lead": "A5:6 G5:2 F5:4 D5:4 | Bb5:6 A5:2 F5:4 D5:4 | G5:6 F5:2 D5:4 Bb4:4 | E5:4 F5:4 G5:4 A5:4"
+   }
+  }
+ },
+ "song": [
+  "a",
+  "a",
+  "a",
+  "a"
+ ],
+ "echo": {
+  "beats": 0.5,
+  "feedback": 0.28,
+  "mix": 0.18
+ },
+ "level": 0.85
+}
